@@ -1,0 +1,13 @@
+﻿# Arquivos gerados ao compilar a aplicação e os testes
+bin/
+obj/
+
+# Bancos SQLite locais
+*.db
+*.db-shm
+*.db-wal
+*.db-journal
+
+# Arquivos locais das ferramentas de desenvolvimento
+.vs/
+.github/modernize/.runtime/

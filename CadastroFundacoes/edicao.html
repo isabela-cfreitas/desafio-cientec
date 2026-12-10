@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Editar fundação</title>
+    <link rel="stylesheet" href="/estilo.css">
+</head>
+<body>
+    <main>
+        <a class="voltar" href="/#consulta">← Voltar à consulta</a>
+        <h1>Editar fundação</h1>
+
+        <form method="post" action="/fundacoes/editar">
+            <input type="hidden" name="cnpjOriginal" value="{0}">
+
+            <p>
+                <label for="nome">Nome da fundação</label>
+                <input id="nome" name="nome" type="text" value="{1}" required>
+            </p>
+
+            <p>
+                <label for="cnpj">CNPJ</label>
+                <input id="cnpj" name="cnpj" type="text" value="{0}" required>
+            </p>
+
+            <p>
+                <label for="email">E-mail</label>
+                <input id="email" name="email" type="email" value="{2}" required>
+            </p>
+
+            <p>
+                <label for="telefone">Telefone</label>
+                <input id="telefone" name="telefone" type="tel" value="{3}" required>
+            </p>
+
+            <p>
+                <label for="instituicao">Instituição apoiada</label>
+                <input id="instituicao" name="instituicao" type="text" value="{4}" required>
+            </p>
+
+            <button type="submit">Salvar alterações</button>
+            <a href="/#consulta">Cancelar</a>
+        </form>
+
+        <form class="form-exclusao" method="post" action="/fundacoes/excluir"
+              onsubmit="return confirm('Excluir esta fundação? Essa ação é permanente.');">
+            <input type="hidden" name="cnpjOriginal" value="{0}">
+            <button type="submit">Excluir fundação</button>
+        </form>
+    </main>
+</body>
+</html>

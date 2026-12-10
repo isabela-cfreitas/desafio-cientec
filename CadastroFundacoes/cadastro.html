@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Cadastro de Fundações de Apoio</title>
+    <link rel="stylesheet" href="/estilo.css">
+</head>
+<body>
+    <main>
+        <h1>Fundações de apoio</h1>
+
+        <section>
+            <h2>Cadastrar fundação</h2>
+
+            <form method="post" action="/fundacoes">
+                <p>
+                    <label for="nome">Nome da fundação</label>
+                    <input id="nome" name="nome" type="text" required>
+                </p>
+
+                <p>
+                    <label for="cnpj">CNPJ</label>
+                    <input id="cnpj" name="cnpj" type="text" required>
+                </p>
+
+                <p>
+                    <label for="email">E-mail</label>
+                    <input id="email" name="email" type="email" required>
+                </p>
+
+                <p>
+                    <label for="telefone">Telefone</label>
+                    <input id="telefone" name="telefone" type="tel" required>
+                </p>
+
+                <p>
+                    <label for="instituicao">Instituição apoiada</label>
+                    <input id="instituicao" name="instituicao" type="text" required>
+                </p>
+
+                <button type="submit">Cadastrar</button>
+            </form>
+        </section>
+
+        <section>
+            <h2 id="consulta">Consultar por CNPJ</h2>
+
+            <form method="get" action="/fundacoes/consulta">
+                <p>
+                    <label for="cnpj-consulta">CNPJ da fundação</label>
+                    <input id="cnpj-consulta" name="cnpj" type="text" required>
+                </p>
+
+                <button type="submit">Consultar</button>
+            </form>
+        </section>
+    </main>
+</body>
+</html>
